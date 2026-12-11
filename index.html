@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alutem Templados | Cancelería en Cuautitlán</title>
+<meta name="description" content="Alutem Templados: cancelería residencial en Cuautitlán, Edo. Méx. Ventanas, puertas, canceles para baño, mosquiteros, cristal templado y domos arco cañón. Cotiza por WhatsApp.">
+<meta property="og:title" content="Alutem Templados | Cancelería en Cuautitlán">
+<meta property="og:description" content="Ventanas, puertas, canceles para baño, cristal templado y domos. Cotiza por WhatsApp: 55 7555 1871.">
+<meta name="theme-color" content="#1f2070">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: taller serio de colonia; directo, confiable, sin adornos.
+   IDEA: la página es un perfil de aluminio: líneas finas, marcos, cristal azul.
+   PICTURE: fachada con cancelería señalada; se cambia sola por la foto más nueva de la galería.
+   COLOUR and TYPE: azul marino de la tarjeta, azul cielo, gris aluminio; Archivo 900 para títulos.
+   LAYOUT: barra de contacto, portada partida, servicios, galería, acabados, proceso, cotizador, preguntas, pie. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b0d26);--bg2:light-dark(#f3f6fb,#111439);--ink:light-dark(#121434,#eef0ff);--soft:light-dark(#4b4f73,#b6bbe3);
+--line:light-dark(#e1e5ef,#262a60);--navy:#1f2070;--royal:#2b2d96;--sky:#58aee8;--skyl:light-dark(#e6f2fc,#18205a);--alu:#a9b1c2;--wa:#1fa855}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Archivo",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}img{max-width:100%}
+h1,h2,h3{margin:0;line-height:1.05;text-wrap:balance;font-weight:900}
+h1{font-size:clamp(36px,5.4vw,58px);letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,42px);letter-spacing:-.015em}
+h3{font-size:19px;font-weight:800;line-height:1.2}
+p{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,7vw,104px) 0}
+.alt{background:var(--bg2)}
+.kick{display:inline-flex;align-items:center;gap:10px;color:var(--royal);font-weight:800;font-size:15px;margin-bottom:14px}
+:root[data-theme=dark] .kick{color:var(--sky)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .kick{color:var(--sky)}}
+.kick::before{content:"";width:28px;height:3px;background:var(--sky);border-radius:2px}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:40px}
+.head p{color:var(--soft);font-size:17px}
+@media(max-width:760px){.head{grid-template-columns:minmax(0,1fr)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:12px;font:inherit;font-weight:800;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:20px;height:20px;flex:none}
+.wa{background:var(--wa);color:#fff}.wa:hover{background:#178c45}
+.line{border-color:currentColor;background:transparent;color:inherit}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.hide{display:none!important}
+
+/* barra superior */
+.top{background:var(--navy);color:#cdd2ff;font-size:14px}
+.top .wrap{display:flex;gap:6px 22px;flex-wrap:wrap;align-items:center;min-height:40px;padding-block:6px}
+.top a{color:#fff;text-decoration:none;font-weight:700;white-space:nowrap}
+.top span{white-space:nowrap}
+.top .r{margin-left:auto;display:flex;gap:18px}
+@media(max-width:700px){.top .addr{display:none}.top .r{margin-left:0}}
+
+/* nav */
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;min-height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:21px;line-height:1;color:var(--navy)}
+:root[data-theme=dark] .brand{color:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .brand{color:#fff}}
+.brand svg{width:46px;height:40px;flex:none}
+.brand small{display:block;font-size:11px;font-weight:800;color:var(--sky);margin-top:3px;letter-spacing:.06em}
+.menu{display:flex;gap:2px;margin-left:auto}
+.menu a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:10px}
+.menu a:hover{background:var(--skyl)}
+.burger{display:none;margin-left:auto;width:48px;height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.burger svg{width:22px;height:22px}
+@media(max-width:900px){
+ .burger{display:grid;place-items:center}.nav .wa{display:none}
+ .menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,18px) 16px}
+ .menu.open{display:flex}.menu a{padding:14px 8px;border-bottom:1px solid var(--line)}
+}
+
+/* portada */
+.hero{position:relative;background:radial-gradient(120% 80% at 100% 0%,#3a3cb0 0%,var(--navy) 55%,#16175a 100%);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 1px,transparent 1px 96px);pointer-events:none}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center;padding-block:clamp(48px,6vw,88px)}
+.loc{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 14px 6px 10px;font-size:14px;font-weight:600;margin-bottom:22px}
+.loc i{width:8px;height:8px;border-radius:50%;background:#5fe08e;box-shadow:0 0 0 4px rgba(95,224,142,.2)}
+.hero h1 em{font-style:normal;color:var(--sky)}
+.lead{font-size:18px;color:#d8dcff;margin:20px 0 30px;max-width:33em}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .line{color:#fff;border-color:rgba(255,255,255,.5)}
+.checks{display:grid;gap:10px;margin:30px 0 0;padding:0;list-style:none;font-size:15px;color:#e3e6ff}
+.checks li{display:flex;gap:10px;align-items:center}
+.checks svg{width:20px;height:20px;flex:none;color:var(--sky)}
+.frame{position:relative;border-radius:22px;padding:12px;background:linear-gradient(145deg,#eef1f6,#9aa3b6);box-shadow:0 40px 80px rgba(0,0,30,.5)}
+.frame .in{border-radius:14px;overflow:hidden;aspect-ratio:600/470;background:#dff0fb;position:relative}
+.frame .in>svg,.frame .in>img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover}
+.frame .tagp{position:absolute;left:24px;top:24px;background:rgba(15,16,60,.85);color:#fff;font-size:14px;font-weight:700;padding:8px 14px;border-radius:10px}
+.frame .tagp:empty{display:none}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}.hero .pic{order:-1}}
+
+/* servicios */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:960px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svc{grid-template-columns:minmax(0,1fr)}}
+.s{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px;transition:border-color .2s,box-shadow .2s,transform .2s}
+.s:hover{border-color:var(--sky);box-shadow:0 18px 40px rgba(31,32,112,.12);transform:translateY(-3px)}
+.s .ic{width:60px;height:60px;border-radius:14px;background:var(--skyl);display:grid;place-items:center}
+.s .ic svg{width:40px;height:40px}
+.s p{color:var(--soft);font-size:15px;flex:1}
+.s a{font-weight:800;color:var(--royal);text-decoration:none;display:inline-flex;gap:6px;align-items:center;min-height:44px}
+:root[data-theme=dark] .s a{color:var(--sky)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .s a{color:var(--sky)}}
+.s a:hover{text-decoration:underline}
+
+/* galería */
+.gfil{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.gfil button{font:inherit;font-weight:600;font-size:15px;border:1.5px solid var(--line);border-radius:999px;padding:0 18px;min-height:44px;background:var(--bg);color:var(--ink);cursor:pointer}
+.gfil button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));grid-auto-rows:220px;gap:14px}
+.gal>:nth-child(6n+1){grid-row:span 2}
+@media(max-width:600px){.gal{grid-auto-rows:240px}.gal>:nth-child(6n+1){grid-row:auto}.ph{min-height:0}}
+.gi{position:relative;border:0;padding:0;margin:0;border-radius:16px;overflow:hidden;background:var(--skyl);cursor:zoom-in;display:block;width:100%;height:100%}
+.gi img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.gi:hover img{transform:scale(1.05)}
+.gi span{position:absolute;inset:auto 0 0 0;padding:36px 14px 12px;background:linear-gradient(transparent,rgba(12,13,50,.88));color:#fff;font-size:14px;font-weight:600;text-align:left}
+.ph{border-radius:16px;border:2px dashed var(--line);display:grid;place-items:center;text-align:center;padding:16px;color:var(--soft);font-weight:600;background:var(--bg)}
+.ph svg{width:40px;height:40px;display:block;margin:0 auto 8px;color:var(--alu)}
+.gnote{color:var(--soft);font-size:14px;margin-top:16px}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(6,7,26,.95);display:grid;grid-template-rows:minmax(0,1fr) auto;padding:64px 16px 20px}
+.lb img{max-width:100%;max-height:100%;margin:auto;object-fit:contain;border-radius:8px}
+.lb p{color:#fff;text-align:center;margin-top:12px}
+.lb button{position:absolute;font:inherit;font-size:28px;line-height:1;width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer}
+.lb .x{top:10px;right:12px}.lb .pv{left:10px;top:50%}.lb .nx{right:10px;top:50%}
+
+/* acabados */
+.acab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:760px){.acab{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:26px}
+.panel h3{margin-bottom:6px}.panel>p{color:var(--soft);font-size:15px;margin-bottom:18px}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:14px}
+.sw div{font-size:14px;font-weight:600;text-align:center}
+.sw i{display:block;height:64px;border-radius:12px;margin-bottom:8px;border:1px solid var(--line);box-shadow:inset 0 -14px 20px rgba(0,0,0,.12),inset 0 8px 12px rgba(255,255,255,.35)}
+
+/* proceso */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:n}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+.steps div{position:relative;padding:24px;border-radius:18px;background:var(--bg);border:1px solid var(--line)}
+.steps div::before{counter-increment:n;content:counter(n);display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--navy);color:#fff;font-weight:900;font-size:18px;margin-bottom:16px}
+.steps p{color:var(--soft);font-size:15px;margin-top:8px}
+
+/* cotizador */
+.cot{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.cot::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 1px,transparent 1px 96px)}
+.qgrid{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+@media(max-width:860px){.qgrid{grid-template-columns:minmax(0,1fr)}}
+.cot .kick{color:var(--sky)}
+.cot .lead{margin:16px 0 28px}
+.info{display:grid;gap:14px}
+.it{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:center;text-decoration:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px}
+.it .ic{width:48px;height:48px;border-radius:12px;background:var(--royal);display:grid;place-items:center}
+.it .ic svg{width:24px;height:24px;color:#fff}
+.it b{display:block;font-size:17px}.it span{color:#c9ceff;font-size:14px}
+form{background:var(--bg);color:var(--ink);border-radius:20px;padding:clamp(20px,3vw,32px);display:grid;gap:16px;box-shadow:0 30px 60px rgba(0,0,30,.35)}
+form h3{font-size:22px}
+label,legend{font-weight:700;font-size:15px}
+label{display:grid;gap:6px}
+fieldset{border:0;padding:0;margin:0}legend{margin-bottom:8px}
+input,select,textarea{font:inherit;font-size:16px;min-height:50px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:100px;resize:vertical}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+@media(max-width:480px){.row{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:inline-flex;align-items:center;gap:8px;font-weight:600;border:1.5px solid var(--line);border-radius:999px;padding:0 14px;min-height:44px;cursor:pointer}
+.chips input{width:18px;height:18px;min-height:0;accent-color:var(--royal)}
+.chips label:has(input:checked){border-color:var(--royal);background:var(--skyl)}
+.out{font-size:14px;color:var(--soft);white-space:pre-wrap;background:var(--skyl);border-radius:12px;padding:14px}
+
+/* preguntas */
+.faq{display:grid;gap:12px;max-width:860px}
+details{border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+summary{cursor:pointer;list-style:none;padding:18px 54px 18px 20px;font-weight:800;font-size:17px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:26px;font-weight:400;color:var(--sky)}
+details[open] summary::after{content:"–"}
+details p{padding:0 20px 20px;color:var(--soft)}
+
+footer{background:#14155a;color:#c9ceff;padding:48px 0 28px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:28px}
+@media(max-width:760px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+footer .brand{color:#fff;margin-bottom:14px}
+footer h4{color:#fff;margin:0 0 10px;font-size:15px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:15px}
+footer a{color:#fff;text-decoration:none}footer a:hover{text-decoration:underline}
+.legal{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+.float{position:fixed;right:18px;bottom:18px;z-index:50;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.3)}
+.float svg{width:32px;height:32px;color:#fff}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+<symbol id="ph" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="chk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".2"/><path d="m7 12.5 3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="cam" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+<symbol id="fb" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8V6.5c0-.7.5-1 1-1h2V2h-3c-3 0-4 2-4 4.3V8H8v3.6h2V22h4V11.6h2.8L17 8z"/></symbol>
+<symbol id="logo" viewBox="0 0 110 96">
+  <path d="M6 44 Q55 -4 104 50" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M8 46 v38 h28 V54z" fill="#58aee8"/><path d="M8 46 l28 8" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M36 32 l22-8 v60 h-22z" fill="#58aee8"/><path d="M58 24 l14 6 v54 h-14z" fill="#2b2d96"/>
+  <path d="M62 54 l34-6 v36 h-34z" fill="#58aee8"/><path d="M96 48 l6 4 v32 h-6z" fill="#2b2d96"/>
+  <rect x="4" y="84" width="102" height="10" rx="2" fill="currentColor"/>
+</symbol>
+</defs></svg>
+
+<div class="top"><div class="wrap">
+  <span class="addr">Av. 6 Loc. 1, San Blas II, Cuautitlán, Edo. Méx.</span>
+  <div class="r"><span>WhatsApp <a href="https://wa.me/525575551871" target="_blank" rel="noopener">55 7555 1871</a></span><span>Tel. <a href="tel:+525543146682">55 4314 6682</a></span></div>
+</div></div>
+
+<header><div class="wrap nav">
+  <a class="brand" href="#inicio" aria-label="Alutem Templados, inicio"><svg aria-hidden="true"><use href="#logo"/></svg><span>ALUTEM<small>TEMPLADOS</small></span></a>
+  <nav class="menu" id="menu" aria-label="Principal">
+    <a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#acabados">Acabados</a><a href="#proceso">Cómo trabajamos</a><a href="#cotiza">Cotiza</a>
+  </nav>
+  <a class="btn wa" href="https://wa.me/525575551871?text=Hola%2C%20quiero%20una%20cotizaci%C3%B3n" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Cotizar</a>
+  <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</div></header>
+
+<main>
+<section class="hero" id="inicio"><div class="wrap hgrid">
+  <div>
+    <span class="loc"><i></i>Cancelería en Cuautitlán y alrededores</span>
+    <h1>Aluminio y cristal templado <em>a la medida de tu casa</em></h1>
+    <p class="lead">Ventanas, puertas, canceles para baño, mosquiteros y domos arco cañón. Mándanos tus medidas o una foto y te cotizamos por WhatsApp.</p>
+    <div class="ctas">
+      <a class="btn wa" href="https://wa.me/525575551871?text=Hola%2C%20quiero%20una%20cotizaci%C3%B3n" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Cotizar por WhatsApp</a>
+      <a class="btn line" href="#trabajos">Ver trabajos</a>
+    </div>
+    <ul class="checks">
+      <li><svg><use href="#chk"/></svg>Trabajos a la medida para casa</li>
+      <li><svg><use href="#chk"/></svg>Atención directa con Mario Pérez</li>
+      <li><svg><use href="#chk"/></svg>Local en San Blas II, Cuautitlán</li>
+    </ul>
+  </div>
+  <div class="pic"><div class="frame"><div class="in" id="heroPic"><svg viewBox="0 0 600 470" role="img" aria-label="Fachada de casa de fraccionamiento con ventanas, puerta, barandal de cristal y domo arco cañón de aluminio">
+        <defs>
+          <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fcaf2"/><stop offset="1" stop-color="#dff0fb"/></linearGradient>
+          <linearGradient id="vid" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfeafc"/><stop offset=".55" stop-color="#7fbfe9"/><stop offset="1" stop-color="#4f97cf"/></linearGradient>
+          <linearGradient id="al" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eef1f6"/><stop offset="1" stop-color="#a9b1c2"/></linearGradient>
+          <linearGradient id="domo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3fa" stop-opacity=".95"/><stop offset="1" stop-color="#58aee8" stop-opacity=".55"/></linearGradient>
+          <g id="ventana"><rect width="96" height="70" fill="url(#al)" rx="2"/><rect x="6" y="6" width="40" height="58" fill="url(#vid)"/><rect x="50" y="6" width="40" height="58" fill="url(#vid)"/><path d="M10 12h14L10 32z" fill="#fff" opacity=".6"/><rect x="44" y="28" width="4" height="14" rx="2" fill="#6f778b"/><rect x="-6" y="70" width="108" height="7" fill="#d9d2c4"/></g>
+        </defs>
+        <rect width="600" height="470" rx="20" fill="url(#cielo)"/>
+        <circle cx="520" cy="70" r="30" fill="#fff4c4"/>
+        <rect x="0" y="150" width="60" height="270" fill="#e8a3b8"/><rect x="0" y="150" width="60" height="10" fill="#d48aa1"/>
+        <rect x="548" y="170" width="52" height="250" fill="#9fd1b0"/><rect x="548" y="170" width="52" height="10" fill="#86bf99"/>
+        <rect x="430" y="70" width="44" height="54" rx="8" fill="#22242e"/><rect x="430" y="76" width="44" height="6" fill="#3a3d4c"/><rect x="438" y="124" width="28" height="10" fill="#8d95a8"/>
+        <rect x="70" y="128" width="470" height="292" fill="#f1c27d"/>
+        <rect x="64" y="122" width="482" height="14" fill="#e3ad62"/>
+        <rect x="70" y="268" width="470" height="12" fill="#e3ad62"/>
+        <use href="#ventana" x="110" y="168"/>
+        <use href="#ventana" x="250" y="168"/>
+        <rect x="390" y="160" width="110" height="108" fill="#d8955a"/>
+        <rect x="398" y="166" width="94" height="102" fill="url(#al)"/><rect x="404" y="172" width="82" height="96" fill="url(#vid)"/><path d="M445 172v96" stroke="#a9b1c2" stroke-width="4"/>
+        <rect x="380" y="226" width="130" height="44" fill="#9fd6f6" opacity=".55" stroke="#c9d0dc" stroke-width="4"/><path d="M380 226h130" stroke="#8d95a8" stroke-width="6"/>
+        <path d="M86 300 Q170 236 254 300" fill="url(#domo)" stroke="#8d95a8" stroke-width="5"/>
+        <path d="M128 280 Q170 258 212 280" fill="none" stroke="#fff" stroke-width="3" opacity=".7"/>
+        <path d="M86 300v120M254 300v120" stroke="#8d95a8" stroke-width="6"/>
+        <rect x="92" y="300" width="156" height="120" fill="#c98f4e" opacity=".35"/>
+        <rect x="290" y="300" width="72" height="120" fill="url(#al)"/><rect x="298" y="308" width="56" height="50" fill="url(#vid)"/><rect x="298" y="364" width="56" height="50" fill="#8d95a8"/><rect x="344" y="356" width="6" height="18" rx="3" fill="#2b2d96"/>
+        <g transform="translate(390 312)"><rect width="110" height="70" fill="url(#al)" rx="2"/><rect x="6" y="6" width="98" height="58" fill="url(#vid)"/><path d="M6 20h98M6 34h98M6 48h98M20 6v58M34 6v58M48 6v58M62 6v58M76 6v58M90 6v58" stroke="#2b2d96" stroke-width=".8" opacity=".5"/><rect x="-6" y="70" width="122" height="7" fill="#d9d2c4"/></g>
+        <path d="M520 420c-4-40 6-90 -6-150" stroke="#6b4a2b" stroke-width="5" fill="none"/>
+        <g fill="#d6247a"><circle cx="512" cy="280" r="10"/><circle cx="526" cy="300" r="9"/><circle cx="508" cy="318" r="11"/><circle cx="530" cy="336" r="8"/><circle cx="514" cy="352" r="9"/><circle cx="500" cy="296" r="7"/></g>
+        <g fill="#3f8a4a"><circle cx="520" cy="290" r="5"/><circle cx="504" cy="330" r="5"/><circle cx="532" cy="318" r="4"/></g>
+        <rect x="0" y="420" width="600" height="22" fill="#c9c6c0"/><rect x="0" y="442" width="600" height="28" fill="#6c6f7a"/>
+        <rect x="268" y="412" width="20" height="10" fill="#c04f2a"/><path d="M270 412c0-14 16-14 16 0" fill="#3f8a4a"/>
+        <g font-family="Archivo,sans-serif" font-size="13" font-weight="800">
+          <g transform="translate(112 140)"><rect width="74" height="22" rx="11" fill="#2b2d96"/><text x="37" y="15" fill="#fff" text-anchor="middle">Ventanas</text></g>
+          <g transform="translate(378 134)"><rect width="134" height="22" rx="11" fill="#2b2d96"/><text x="67" y="15" fill="#fff" text-anchor="middle">Barandal de cristal</text></g>
+          <g transform="translate(102 236)"><rect width="136" height="22" rx="11" fill="#fff"/><text x="68" y="15" fill="#2b2d96" text-anchor="middle">Domo arco cañón</text></g>
+          <g transform="translate(286 392)"><rect width="80" height="22" rx="11" fill="#2b2d96"/><text x="40" y="15" fill="#fff" text-anchor="middle">Puerta</text></g>
+          <g transform="translate(398 392)"><rect width="94" height="22" rx="11" fill="#2b2d96"/><text x="47" y="15" fill="#fff" text-anchor="middle">Mosquitero</text></g>
+        </g>
+      </svg></div><span class="tagp" id="heroTag"></span></div></div>
+</div></section>
+
+<section class="band" id="servicios"><div class="wrap">
+  <div class="head rv"><div><span class="kick">Servicios</span><h2>Todo en aluminio y vidrio para tu casa</h2></div><p>Fabricamos a la medida de tu hueco. Si no ves lo que necesitas, escríbenos y lo vemos.</p></div>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<section class="band alt" id="trabajos"><div class="wrap">
+  <div class="head rv"><div><span class="kick">Trabajos</span><h2>Lo que ya instalamos</h2></div><p>Fotos reales de nuestros trabajos, actualizadas por nosotros mismos.</p></div>
+  <div class="gfil hide" id="gfil" role="group" aria-label="Filtrar trabajos"></div>
+  <div class="gal" id="gal"></div>
+  <p class="gnote" id="gnote">Muy pronto verás aquí fotos de nuestros trabajos.</p>
+  <button class="btn line hide" id="gmas" type="button" style="margin-top:22px">Ver más fotos</button>
+</div></section>
+
+<section class="band" id="acabados"><div class="wrap">
+  <div class="head rv"><div><span class="kick">Acabados</span><h2>Elige color y tipo de cristal</h2></div><p>Te ayudamos a escoger lo que mejor combina con tu fachada. Pregunta por la disponibilidad al cotizar.</p></div>
+  <div class="acab">
+    <div class="panel rv"><h3>Colores de aluminio</h3><p>Los acabados más pedidos en casa.</p>
+      <div class="sw" id="swA"></div></div>
+    <div class="panel rv"><h3>Tipos de cristal</h3><p>Para privacidad, luz o seguridad.</p>
+      <div class="sw" id="swC"></div></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="proceso"><div class="wrap">
+  <div class="head rv"><div><span class="kick">Cómo trabajamos</span><h2>De tus medidas a tu casa</h2></div><p>Sin vueltas: todo se arregla por WhatsApp.</p></div>
+  <div class="steps">
+    <div class="rv"><h3>Nos escribes</h3><p>Mándanos medidas aproximadas o una foto del lugar.</p></div>
+    <div class="rv"><h3>Te cotizamos</h3><p>Te damos opciones de material, color y cristal con su precio.</p></div>
+    <div class="rv"><h3>Fabricamos</h3><p>Hacemos tu trabajo a la medida en nuestro taller.</p></div>
+    <div class="rv"><h3>Instalamos</h3><p>Acordamos fecha y lo dejamos listo en tu casa.</p></div>
+  </div>
+</div></section>
+
+<section class="band cot" id="cotiza"><div class="wrap qgrid">
+  <div>
+    <span class="kick">Cotiza</span>
+    <h2>Pide tu cotización en un minuto</h2>
+    <p class="lead">Llena lo que sepas y se arma tu mensaje para WhatsApp. Las medidas pueden ser aproximadas.</p>
+    <div class="info">
+      <a class="it" href="https://wa.me/525575551871" target="_blank" rel="noopener"><span class="ic" style="background:var(--wa)"><svg><use href="#wa"/></svg></span><span><b>55 7555 1871</b><span>WhatsApp</span></span></a>
+      <a class="it" href="tel:+525543146682"><span class="ic"><svg><use href="#ph"/></svg></span><span><b>55 4314 6682</b><span>Llamadas</span></span></a>
+      <a class="it" href="https://www.google.com/maps/search/?api=1&query=Av.+6+San+Blas+II+Cuautitl%C3%A1n+Estado+de+M%C3%A9xico" target="_blank" rel="noopener"><span class="ic"><svg><use href="#pin"/></svg></span><span><b>Av. 6 Loc. 1, San Blas II</b><span>Cuautitlán, Edo. Méx. · Ver en mapa</span></span></a>
+    </div>
+  </div>
+  <form id="f" novalidate>
+    <h3>Datos para tu cotización</h3>
+    <fieldset><legend>¿Qué necesitas?</legend><div class="chips" id="chips"></div></fieldset>
+    <div class="row">
+      <label>Tu nombre<input id="nom" autocomplete="name" placeholder="Ej. Laura"></label>
+      <label>Colonia o municipio<input id="col" placeholder="Ej. Cuautitlán Izcalli"></label>
+    </div>
+    <div class="row">
+      <label>Medidas aproximadas<input id="med" placeholder="Ej. 1.20 × 1.50 m"></label>
+      <label>Color de aluminio<select id="color"><option>No sé todavía</option><option>Natural</option><option>Blanco</option><option>Negro</option><option>Champagne</option><option>Bronce</option></select></label>
+    </div>
+    <label>Detalles<textarea id="det" placeholder="Cuántas piezas, tipo de cristal, si hay que quitar algo viejo…"></textarea></label>
+    <button class="btn wa" type="submit"><svg><use href="#wa"/></svg>Enviar por WhatsApp</button>
+    <div class="out hide" id="out"></div>
+  </form>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="head rv"><div><span class="kick">Preguntas</span><h2>Dudas frecuentes</h2></div><p>Si tienes otra pregunta, escríbenos por WhatsApp.</p></div>
+  <div class="faq">
+    <details><summary>¿Cómo les mando mis medidas?</summary><p>Mide ancho y alto del hueco en metros y mándalo por WhatsApp junto con una foto. Si no sabes medir, mándanos solo la foto y te orientamos.</p></details>
+    <details><summary>¿Qué es el cristal templado?</summary><p>Es un vidrio tratado con calor que lo hace más resistente que el vidrio común. Si llega a romperse, se hace pedacitos sin filo, por eso se usa en canceles de baño y puertas.</p></details>
+    <details><summary>¿Qué colores de aluminio manejan?</summary><p>Los más comunes son natural, blanco, negro, champagne y bronce. Pregunta al cotizar cuáles hay disponibles para tu trabajo.</p></details>
+    <details><summary>¿Dónde están?</summary><p>En Av. 6 Loc. 1, San Blas II, Cuautitlán, Estado de México. Atiende Mario Pérez.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div><a class="brand" href="#inicio"><svg aria-hidden="true" style="color:#fff"><use href="#logo"/></svg><span>ALUTEM<small>TEMPLADOS</small></span></a>
+      <p>Cancelería residencial en aluminio y cristal templado. ¡Su mejor opción!</p></div>
+    <div><h4>Servicios</h4><ul id="fsvc"></ul></div>
+    <div><h4>Contacto</h4><ul>
+      <li>WhatsApp: <a href="https://wa.me/525575551871" target="_blank" rel="noopener">55 7555 1871</a></li>
+      <li>Tel: <a href="tel:+525543146682">55 4314 6682</a></li>
+      <li>Av. 6 Loc. 1, San Blas II, Cuautitlán</li>
+      <li>Facebook: Aluminio y Vidrio Alutem</li>
+      <li>Instagram: alumino templados</li>
+    </ul></div>
+  </div>
+  <div class="legal"><span>© <span id="yr">2026</span> Alutem Templados</span><span>Atención: Mario Pérez</span></div>
+</div></footer>
+
+<a class="float" href="https://wa.me/525575551871?text=Hola%2C%20quiero%20una%20cotizaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script>
+{
+const WA='https://wa.me/525575551871?text=';
+const R='#2b2d96',S='#58aee8',A='#8d95a8';
+const svc=[
+ ['Ventanas','Corredizas, fijas o abatibles, a la medida de tu hueco y en el color que elijas.',`<rect x="6" y="10" width="52" height="44" rx="2" fill="${S}" stroke="${R}" stroke-width="3"/><path d="M32 10v44" stroke="${R}" stroke-width="3"/><path d="M11 16h12L11 34z" fill="#fff" opacity=".7"/>`],
+ ['Puertas','Puertas de aluminio para entrada, patio o cocina, con cristal o panel.',`<rect x="18" y="6" width="28" height="52" rx="1" fill="none" stroke="${R}" stroke-width="3"/><rect x="23" y="11" width="18" height="22" fill="${S}"/><rect x="23" y="38" width="18" height="15" fill="${A}" opacity=".5"/><circle cx="40" cy="36" r="2.4" fill="${R}"/>`],
+ ['Canceles para baño','Corredizos o abatibles en cristal templado, para regadera o tina.',`<path d="M10 58V10h44v48" fill="none" stroke="${R}" stroke-width="3"/><rect x="14" y="14" width="18" height="44" fill="${S}" opacity=".7"/><path d="M42 18c0 7 9 7 9 0" stroke="${A}" stroke-width="3" fill="none"/><path d="M46 28v4M43 35v4M49 35v4" stroke="${S}" stroke-width="2.4" stroke-linecap="round"/>`],
+ ['Mosquiteros','Fijos o corredizos: entra el aire sin que entren moscos.',`<rect x="8" y="8" width="48" height="48" rx="2" fill="none" stroke="${R}" stroke-width="3"/><path d="M8 18h48M8 28h48M8 38h48M8 48h48M18 8v48M28 8v48M38 8v48M48 8v48" stroke="${S}" stroke-width="1.2"/>`],
+ ['Cristal templado','Más resistente que el vidrio común y, si se rompe, no deja filos.',`<path d="M14 6h36v52H14z" fill="${S}" opacity=".55" stroke="${R}" stroke-width="3"/><path d="M20 12h12L20 30z" fill="#fff" opacity=".85"/><path d="M36 44l6 6M42 44l-6 6" stroke="${R}" stroke-width="2.4" stroke-linecap="round"/>`],
+ ['Domos arco cañón','Techos curvos para patios, cocheras y pasillos con luz natural.',`<path d="M6 48Q32 4 58 48" fill="${S}" opacity=".6" stroke="${R}" stroke-width="3"/><path d="M6 48h52M14 48v8M50 48v8" stroke="${R}" stroke-width="3"/><path d="M20 46Q32 22 44 46" fill="none" stroke="#fff" stroke-width="2" opacity=".75"/>`]
+];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('svc').innerHTML=svc.map(([t,d,i])=>`<article class="s rv"><span class="ic"><svg viewBox="0 0 64 64" aria-hidden="true">${i}</svg></span><h3>${t}</h3><p>${d}</p><a href="${WA+encodeURIComponent('Hola, quiero cotizar: '+t)}" target="_blank" rel="noopener">Cotizar ${t.toLowerCase()} →</a></article>`).join('');
+$('fsvc').innerHTML=svc.map(([t])=>`<li><a href="#servicios">${t}</a></li>`).join('');
+$('chips').innerHTML=svc.map(([t],i)=>`<label><input type="checkbox" name="s" value="${t}"${i==0?' checked':''}>${t}</label>`).join('');
+$('swA').innerHTML=[['Natural','linear-gradient(135deg,#f2f4f7,#a8b0bf)'],['Blanco','linear-gradient(135deg,#fff,#dfe3ea)'],['Negro','linear-gradient(135deg,#4a4d57,#141519)'],['Champagne','linear-gradient(135deg,#efe2c6,#bfa77a)'],['Bronce','linear-gradient(135deg,#8a6a4c,#4a3524)']].map(([n,g])=>`<div><i style="background:${g}"></i>${n}</div>`).join('');
+$('swC').innerHTML=[['Claro','linear-gradient(135deg,#e8f6ff,#9fd3f3)'],['Esmerilado','repeating-linear-gradient(45deg,#eef2f5 0 3px,#dde4ea 3px 6px)'],['Tintado','linear-gradient(135deg,#7d8a96,#3c4650)'],['Reflectivo','linear-gradient(135deg,#bfe0f5,#3d6f96 60%,#d8eefc)']].map(([n,g])=>`<div><i style="background:${g}"></i>${n}</div>`).join('');
+$('yr').textContent=new Date().getFullYear();
+
+const bur=$('burger'),menu=$('menu');
+bur.addEventListener('click',()=>{const o=menu.classList.toggle('open');bur.setAttribute('aria-expanded',o)});
+menu.addEventListener('click',e=>{if(e.target.closest('a')){menu.classList.remove('open');bur.setAttribute('aria-expanded',false)}});
+
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}},{rootMargin:'0px 0px -60px'}):null;
+for(const el of document.querySelectorAll('.rv'))io?io.observe(el):el.classList.add('on');
+
+/* galería automática */
+const gal=$('gal');
+const NOMC={'ventanas':'Ventanas','puertas':'Puertas','canceles-bano':'Canceles de baño','mosquiteros':'Mosquiteros','cristal-templado':'Cristal templado','domos':'Domos','otros':'Otros'};
+gal.innerHTML=['Canceles de baño','Ventanas','Puertas','Domos'].map(t=>`<div class="ph"><div><svg><use href="#cam"/></svg>${t}</div></div>`).join('');
+let fotos=[],filtro='todos',vis=12,lbI=0,lbList=[];
+const cap=f=>NOMC[f.categoria]+(f.titulo?' · '+f.titulo:'');
+function pintar(){
+  lbList=fotos.filter(f=>filtro==='todos'||f.categoria===filtro);
+  gal.innerHTML=lbList.slice(0,vis).map((f,i)=>`<button class="gi" type="button" data-i="${i}"><img src="${esc(f.url)}" alt="${esc(cap(f))}" loading="lazy"><span>${esc(cap(f))}</span></button>`).join('');
+  $('gmas').classList.toggle('hide',lbList.length<=vis);
+}
+fetch('/api/photos').then(r=>r.ok?r.json():null).then(j=>{
+  if(!j||!j.fotos||!j.fotos.length)return;
+  fotos=j.fotos;
+  const cats=[...new Set(fotos.map(f=>f.categoria))],fil=$('gfil');
+  if(cats.length>1){fil.innerHTML=[['todos','Todos'],...cats.map(c=>[c,NOMC[c]||c])].map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${k==='todos'}">${n}</button>`).join('');fil.classList.remove('hide')}
+  fil.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filtro=b.dataset.k;vis=12;for(const x of fil.children)x.setAttribute('aria-pressed',x===b);pintar()});
+  $('gnote').classList.add('hide');pintar();
+  const h=new Image();h.alt=cap(fotos[0]);h.onload=()=>{$('heroPic').replaceChildren(h);$('heroTag').textContent='Trabajo reciente: '+cap(fotos[0])};h.src=fotos[0].url;
+}).catch(()=>{});
+$('gmas').addEventListener('click',()=>{vis+=12;pintar()});
+let lb=null;
+function cerrar(){if(lb)lb.classList.add('hide')}
+function abrir(i){
+  lbI=(i+lbList.length)%lbList.length;const f=lbList[lbI];
+  if(!lb){lb=document.createElement('div');lb.className='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');
+    lb.innerHTML='<img alt=""><p></p><button class="x" type="button" aria-label="Cerrar">×</button><button class="pv" type="button" aria-label="Anterior">‹</button><button class="nx" type="button" aria-label="Siguiente">›</button>';
+    lb.querySelector('.x').onclick=cerrar;lb.querySelector('.pv').onclick=()=>abrir(lbI-1);lb.querySelector('.nx').onclick=()=>abrir(lbI+1);
+    lb.addEventListener('click',e=>{if(e.target===lb)cerrar()});document.body.append(lb)}
+  lb.classList.remove('hide');const im=lb.querySelector('img');im.src=f.url;im.alt=cap(f);lb.querySelector('p').textContent=cap(f);lb.querySelector('.x').focus();
+}
+gal.addEventListener('click',e=>{const b=e.target.closest('.gi');if(b)abrir(+b.dataset.i)});
+document.addEventListener('keydown',e=>{if(!lb||lb.classList.contains('hide'))return;if(e.key==='Escape')cerrar();if(e.key==='ArrowRight')abrir(lbI+1);if(e.key==='ArrowLeft')abrir(lbI-1)});
+
+/* cotizador */
+const f=$('f'),out=$('out'),v=id=>$(id).value.trim();
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const sel=[...f.querySelectorAll('input[name=s]:checked')].map(x=>x.value);
+  const l=['Hola, quiero una cotización con Alutem.'];
+  if(v('nom'))l.push('Nombre: '+v('nom'));
+  l.push('Necesito: '+(sel.length?sel.join(', '):'(por definir)'));
+  if(v('med'))l.push('Medidas: '+v('med'));
+  l.push('Color: '+v('color'));
+  if(v('col'))l.push('Zona: '+v('col'));
+  if(v('det'))l.push('Detalles: '+v('det'));
+  const msg=l.join('\n'),url=WA+encodeURIComponent(msg);
+  out.classList.remove('hide');out.textContent='Tu mensaje:\n'+msg+'\n\n';
+  const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.textContent='Abrir WhatsApp con este mensaje';a.style.fontWeight='800';out.append(a);
+  try{const w=window.open(url,'_blank');if(w)w.opener=null}catch(_){}
+});
+}
+</script>
+</body>
+</html>

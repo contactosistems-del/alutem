@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Panel Alutem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--royal:#2b2d96;--royal2:#1f2070;--sky:#58aee8;--sky2:#e7f3fc;--ink:#14163a;--soft:#4a4d72;--line:#dfe3f0;--ok:#1fa855;--bad:#c62f2f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#f4f6fb;color:var(--ink);font:16px/1.5 "Archivo",system-ui,sans-serif}
+header{background:var(--royal);color:#fff;padding:14px max(4vw,16px);display:flex;align-items:center;gap:12px}
+header b{font-weight:900;font-size:19px}header small{color:#cfd5ff;display:block;font-size:13px}
+header button{margin-left:auto;background:transparent;border:1.5px solid #fff;color:#fff}
+main{max-width:760px;margin:0 auto;padding:20px max(4vw,16px) 60px;display:grid;gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+h1{font-size:24px;font-weight:900;margin:0 0 4px}h2{font-size:19px;font-weight:900;margin:0 0 12px}
+p.s{color:var(--soft);margin:0 0 14px;font-size:15px}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+input[type=text],input[type=password]{font:inherit;font-size:16px;min-height:48px;padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);width:100%}
+button,.pick{font:inherit;font-weight:800;min-height:48px;padding:0 20px;border-radius:999px;border:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.pri{background:var(--royal);color:#fff}.pri:disabled{opacity:.5}
+.pick{background:var(--ok);color:#fff;width:100%;font-size:17px;min-height:56px}
+.pick input{display:none}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chips button{background:#fff;border:1.5px solid var(--line);color:var(--ink);font-weight:600;min-height:44px;padding:0 14px}
+.chips button[aria-pressed=true]{background:var(--royal);border-color:var(--royal);color:#fff}
+.err{color:var(--bad);font-weight:700;font-size:15px;min-height:1.5em;margin:8px 0 0}
+.queue{display:grid;gap:10px;margin-top:14px}
+.q{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center}
+.q img{width:64px;height:64px;object-fit:cover;border-radius:10px;background:var(--sky2)}
+.bar{height:8px;background:var(--sky2);border-radius:4px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;width:0;background:var(--sky);transition:width .3s}
+.q.ok .bar i{background:var(--ok);width:100%}.q.bad .bar i{background:var(--bad);width:100%}
+.q span{font-size:14px;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.it{position:relative;border-radius:12px;overflow:hidden;background:var(--sky2);aspect-ratio:1}
+.it img{width:100%;height:100%;object-fit:cover;display:block}
+.it .cap{position:absolute;inset:auto 0 0 0;background:linear-gradient(transparent,rgba(15,16,60,.85));color:#fff;font-size:13px;padding:22px 8px 8px}
+.it .del{position:absolute;top:6px;right:6px;min-height:36px;padding:0 12px;font-size:13px;background:#fff;color:var(--bad)}
+.it .sure{position:absolute;inset:0;background:rgba(20,22,58,.85);display:none;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#fff;font-weight:800;padding:10px;text-align:center}
+.it.ask .sure{display:flex}
+.sure div{display:flex;gap:6px}.sure button{min-height:40px;padding:0 14px;font-size:14px}
+.yes{background:var(--bad);color:#fff}.no{background:#fff;color:var(--ink)}
+.empty{color:var(--soft);text-align:center;padding:24px}
+.hide{display:none!important}
+a{color:var(--royal)}
+</style>
+</head>
+<body>
+<header><div><b>ALUTEM</b><small>Panel de trabajos</small></div><button id="salir" class="hide" type="button">Salir</button></header>
+<main>
+  <section class="card" id="login">
+    <h1>Entrar</h1>
+    <p class="s">Escribe la contraseña del panel para subir fotos a la galería de la página.</p>
+    <form id="fl">
+      <label>Contraseña<input type="password" id="pw" autocomplete="current-password" required></label>
+      <p class="err" id="el"></p>
+      <button class="pri" type="submit" style="width:100%">Entrar</button>
+    </form>
+  </section>
+
+  <section class="card hide" id="subir">
+    <h2>Subir fotos de trabajos</h2>
+    <p class="s">1. Elige qué es. 2. Toma o elige las fotos. Se les pone la marca de agua de Alutem, se suben solas y aparecen en la página.</p>
+    <div class="chips" id="cats"></div>
+    <label style="margin-bottom:14px">Descripción (opcional)<input type="text" id="tit" maxlength="60" placeholder="Ej. Cancel de baño corredizo en Izcalli"></label>
+    <label class="pick"><input type="file" id="files" accept="image/*" multiple>Tomar o elegir fotos</label>
+    <div class="queue" id="queue"></div>
+  </section>
+
+  <section class="card hide" id="lista">
+    <h2>Fotos en la página <span id="cuenta" style="color:var(--soft);font-weight:600"></span></h2>
+    <div class="grid" id="grid"></div>
+    <p class="s" style="margin:14px 0 0">Ver la página: <a href="/#trabajos">galería de trabajos</a></p>
+  </section>
+</main>
+
+<script>
+{
+const CATS=[['ventanas','Ventanas'],['puertas','Puertas'],['canceles-bano','Canceles de baño'],['mosquiteros','Mosquiteros'],['cristal-templado','Cristal templado'],['domos','Domos'],['otros','Otros']];
+const NOM=Object.fromEntries(CATS);
+const $=id=>document.getElementById(id);
+let pw='',cat='ventanas';
+const guardar=v=>{try{v?sessionStorage.setItem('alutem-pw',v):sessionStorage.removeItem('alutem-pw')}catch(_){}};
+const leer=()=>{try{return sessionStorage.getItem('alutem-pw')||''}catch(_){return ''}};
+
+$('cats').innerHTML=CATS.map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${k===cat}">${n}</button>`).join('');
+$('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.k;for(const x of $('cats').children)x.setAttribute('aria-pressed',x===b)});
+
+async function entrar(v){
+  const r=await fetch('/api/login',{method:'POST',headers:{'x-admin-password':v}});
+  if(!r.ok){const j=await r.json().catch(()=>({}));throw new Error(j.error||'No se pudo entrar')}
+  pw=v;guardar(v);
+  for(const id of ['subir','lista','salir'])$(id).classList.remove('hide');
+  $('login').classList.add('hide');
+  cargar();
+}
+$('fl').addEventListener('submit',async e=>{
+  e.preventDefault();$('el').textContent='';
+  try{await entrar($('pw').value)}catch(err){$('el').textContent=err.message}
+});
+$('salir').addEventListener('click',()=>{pw='';guardar('');location.reload()});
+
+
+// Marca de agua: sello con logo abajo a la derecha + texto tenue repetido en diagonal
+const LOGO='data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 96"><path d="M6 44 Q55 -4 104 50" fill="none" stroke="#fff" stroke-width="3"/><path d="M8 46 v38 h28 V54z" fill="#58aee8"/><path d="M36 32 l22-8 v60 h-22z" fill="#58aee8"/><path d="M58 24 l14 6 v54 h-14z" fill="#ffffff"/><path d="M62 54 l34-6 v36 h-34z" fill="#58aee8"/><path d="M96 48 l6 4 v32 h-6z" fill="#ffffff"/><rect x="4" y="84" width="102" height="10" rx="2" fill="#fff"/></svg>');
+let logoImg=null;
+function cargarLogo(){if(logoImg)return Promise.resolve(logoImg);return new Promise(ok=>{const i=new Image();i.onload=()=>{logoImg=i;ok(i)};i.onerror=()=>ok(null);i.src=LOGO})}
+async function marcaDeAgua(x,w,h){
+  try{await document.fonts.load('900 40px Archivo')}catch(_){}
+  const u=Math.max(w,h)/100;
+  // texto diagonal tenue
+  x.save();x.translate(w/2,h/2);x.rotate(-Math.PI/6);
+  x.font=`900 ${Math.round(u*5)}px Archivo, Arial, sans-serif`;x.fillStyle='rgba(255,255,255,.13)';x.textAlign='center';x.textBaseline='middle';
+  const paso=u*22,diag=Math.hypot(w,h);
+  let fila=0;for(let yy=-diag/2;yy<diag/2;yy+=paso,fila++)for(let xx=-diag/2;xx<diag/2;xx+=u*48)x.fillText('ALUTEM',xx+(fila%2?u*24:0),yy);
+  x.restore();
+  // sello
+  const logo=await cargarLogo();
+  const pad=u*2.2,lw=u*6.5,lh=lw*96/110,fs1=Math.round(u*3),fs2=Math.round(u*1.9);
+  x.font=`900 ${fs1}px Archivo, Arial, sans-serif`;const t1='ALUTEM TEMPLADOS',w1=x.measureText(t1).width;
+  x.font=`700 ${fs2}px Archivo, Arial, sans-serif`;const t2='WhatsApp 55 7555 1871',w2=x.measureText(t2).width;
+  const bw=pad*3+lw+Math.max(w1,w2),bh=Math.max(lh,fs1+fs2*1.4)+pad*2,bx=w-bw-u*2.5,by=h-bh-u*2.5;
+  x.save();x.fillStyle='rgba(20,21,90,.72)';
+  x.beginPath();x.roundRect?x.roundRect(bx,by,bw,bh,u*1.4):x.rect(bx,by,bw,bh);x.fill();
+  if(logo)x.drawImage(logo,bx+pad,by+(bh-lh)/2,lw,lh);
+  x.fillStyle='#fff';x.textBaseline='alphabetic';x.textAlign='left';
+  const tx=bx+pad*2+lw,ty=by+bh/2;
+  x.font=`900 ${fs1}px Archivo, Arial, sans-serif`;x.fillText(t1,tx,ty-fs2*.15);
+  x.font=`700 ${fs2}px Archivo, Arial, sans-serif`;x.fillStyle='#9fd3f7';x.fillText(t2,tx,ty+fs2*1.25);
+  x.restore();
+}
+
+// Reduce la foto a 1800 px y la convierte a JPEG para que suba rápido
+async function comprimir(file){
+  let img;
+  try{img=await createImageBitmap(file,{imageOrientation:'from-image'})}
+  catch(_){img=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(new Error('Formato de foto no compatible'));i.src=URL.createObjectURL(file)})}
+  const w=img.width,h=img.height,k=Math.min(1,1800/Math.max(w,h));
+  const c=document.createElement('canvas');c.width=Math.round(w*k);c.height=Math.round(h*k);
+  const x=c.getContext('2d');x.drawImage(img,0,0,c.width,c.height);
+  await marcaDeAgua(x,c.width,c.height);
+  return await new Promise((ok,no)=>c.toBlob(b=>b?ok(b):no(new Error('No se pudo procesar la foto')),'image/jpeg',.82));
+}
+
+function subirUna(blob,titulo,fila){
+  return new Promise((ok,no)=>{
+    const x=new XMLHttpRequest();
+    x.open('POST','/api/upload');
+    x.setRequestHeader('content-type','application/octet-stream');
+    x.setRequestHeader('x-admin-password',pw);
+    x.setRequestHeader('x-categoria',cat);
+    x.setRequestHeader('x-titulo',encodeURIComponent(titulo));
+    x.upload.onprogress=e=>{if(e.lengthComputable)fila.querySelector('.bar i').style.width=(e.loaded/e.total*95)+'%'};
+    x.onload=()=>{let j={};try{j=JSON.parse(x.responseText)}catch(_){}x.status===200?ok(j):no(new Error(j.error||'Error al subir'))};
+    x.onerror=()=>no(new Error('Sin conexión'));
+    x.send(blob);
+  });
+}
+
+$('files').addEventListener('change',async e=>{
+  const files=[...e.target.files];e.target.value='';
+  const titulo=$('tit').value.trim();
+  for(const f of files){
+    const fila=document.createElement('div');fila.className='q';
+    fila.innerHTML=`<img alt=""><div><b></b><div class="bar"><i></i></div><span>Preparando…</span></div>`;
+    fila.querySelector('b').textContent=NOM[cat]+(titulo?' · '+titulo:'');
+    fila.querySelector('img').src=URL.createObjectURL(f);
+    $('queue').prepend(fila);
+    const st=fila.querySelector('span');
+    try{
+      const b=await comprimir(f);st.textContent='Subiendo…';
+      await subirUna(b,titulo,fila);
+      fila.querySelector('.bar i').style.width='100%';fila.classList.add('ok');st.textContent='Lista, ya está en la página';
+    }catch(err){fila.classList.add('bad');st.textContent=err.message}
+  }
+  cargar();
+});
+
+async function cargar(){
+  const g=$('grid');
+  try{
+    const r=await fetch('/api/photos?t='+Date.now(),{cache:'no-store'});const j=await r.json();
+    if(!r.ok)throw new Error(j.error||'');
+    $('cuenta').textContent='('+j.fotos.length+')';
+    if(!j.fotos.length){g.innerHTML='<p class="empty">Todavía no hay fotos. Sube la primera arriba.</p>';return}
+    g.innerHTML='';
+    for(const f of j.fotos){
+      const d=document.createElement('div');d.className='it';
+      d.innerHTML=`<img loading="lazy" alt=""><div class="cap"></div><button class="del" type="button">Borrar</button><div class="sure">¿Quitar esta foto?<div><button class="yes" type="button">Sí, borrar</button><button class="no" type="button">No</button></div></div>`;
+      d.querySelector('img').src=f.url;
+      d.querySelector('.cap').textContent=NOM[f.categoria]+(f.titulo?' · '+f.titulo:'');
+      d.querySelector('.del').onclick=()=>d.classList.add('ask');
+      d.querySelector('.no').onclick=()=>d.classList.remove('ask');
+      d.querySelector('.yes').onclick=async()=>{
+        const r=await fetch('/api/delete',{method:'POST',headers:{'content-type':'application/json','x-admin-password':pw},body:JSON.stringify({url:f.url})});
+        if(r.ok)d.remove();else{d.classList.remove('ask');d.querySelector('.cap').textContent='No se pudo borrar, intenta otra vez'}
+      };
+      g.append(d);
+    }
+  }catch(err){g.innerHTML='<p class="empty">No se pudo cargar la galería.</p>'}
+}
+
+const prev=leer();if(prev)entrar(prev).catch(()=>guardar(''));
+}
+</script>
+</body>
+</html>
